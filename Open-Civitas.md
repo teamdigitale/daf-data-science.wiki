@@ -9,9 +9,9 @@ Il range temporale coperto va dal 2010 al 2013, pertanto la serie storica non è
 
 I dati hanno due diverse granularità: *comunale* (2010-2013) e *provinciale* (2010) e si possono immediatamente suddividere in due filoni:
 
-- *Fabbisogni*: quantità di risorse necessarie al fine dello svolgimento di attività e servizi finalizzati al perseguimento di fini pubblici.
+- **Fabbisogni**: quantità di risorse necessarie al fine dello svolgimento di attività e servizi finalizzati al perseguimento di fini pubblici.
 
--  *Spesa*: denaro utilizzato per adempiere ai serivi pubblici.
+-  **Spesa**: denaro utilizzato per adempiere ai serivi pubblici.
 
 Per quanto riguarda i fabbisogni, abbiamo, per ogni area di interesse, degli indicatori che dettagliano lo specifico fabbisogno secondo le sue caratteristiche e prestazioni. La spesa è meno dettagliata in quanto offre l'importo speso per il singolo fabbisogno.
 
