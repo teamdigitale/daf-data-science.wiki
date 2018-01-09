@@ -1,6 +1,8 @@
-# Dati Open Civitas 
-I dati Open Civitas appartengono al MEF e sono utiliazzati nell'omonimo progetto portato avanti da SOSE. 
+# Dati Open Civitas
+I dati Open Civitas appartengono al MEF e sono utiliazzati nell'omonimo progetto portato avanti da SOSE.
 SOSE è una Spa fondata da MEF e Banca d'Italia che, dal 1999, si occupa di analisi strategica di dati e di supporto metodologico all'Amministrazione finanziaria.
+
+Per avere una visione chiara di Open Civitas, bisogna assolutamente vedere le slides della [RESENTAZIONE_SOSE_CTFS_3MARZO_2016](http://www.mef.gov.it/ministero/commissioni/ctfs/documenti/PRESENTAZIONE_SOSE_CTFS_3MARZO_2016.pdf).
 
 ## Descrizione dei dati
 
@@ -26,25 +28,10 @@ Per quanto riguarda i fabbisogni, abbiamo, per ogni area di interesse, degli ind
 - Viabilità
 - Trasporto pubblico e locale
 - Gestione del territorio
-- Gestione territorio ed ambiente (rifiuti pubblici) 
+- Gestione territorio ed ambiente (rifiuti pubblici)
 
 ## Dati
 
 ### Fabbisogni
 
 I fabbisogni sono calcolati utilizzando una regressione ai minimi quadrati
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
