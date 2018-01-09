@@ -28,6 +28,13 @@ Per quanto riguarda i fabbisogni, abbiamo, per ogni area di interesse, degli ind
 - Gestione del territorio
 - Gestione territorio ed ambiente (rifiuti pubblici) 
 
+## Dati
+
+### Fabbisogni
+
+I fabbisogni sono calcolati utilizzando una regressione ai minimi quadrati
+
+
 
 
 
