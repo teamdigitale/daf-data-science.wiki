@@ -4,7 +4,7 @@ SOSE è una Spa fondata da MEF e Banca d'Italia che, dal 1999, si occupa di anal
 
 ## Descrizione dei dati
 
-Il range temporale coperto va dal 2010 al 2013, pertanto la serie storica non è eccessivamente lunga e soprattutto, è poco "attuale".
+Il range temporale coperto va dal 2010 al 2013, pertanto la serie storica non è eccessivamente lunga e soprattutto, è poco "attuale". Tuttavia, nell'allegato [Nota metodologica aggiornamento fabbisogni standard delle province e delle città metropolitane (20 settembre 2017)](http://www.mef.gov.it/ministero/commissioni/ctfs/documenti/Nota_metodologica_aggiornamento_fabbisogni_standard_province_e_cittx_met....pdf) c'e' un riferimento agli anni dal 2010 al 2015. Sembra quindi che questi dati vengano inviati su base annuale e aggiornati.
 
 
 I dati hanno due diverse granularità: *comunale* (2010-2013) e *provinciale* (2010) e si possono immediatamente suddividere in due filoni:
